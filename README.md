@@ -12,16 +12,17 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e já concluí
 
 ### 🔭 Foco atual
 
-- Estudando **JavaScript**, com ênfase em **Node.js** e **Express.js** para construção de **APIs REST**
-- Aprofundando conhecimentos em back-end e lógica de sistemas
-- Buscando evoluir cada vez mais na área de desenvolvimento e integração de sistemas
+* Desenvolvedor de Sistemas na Liberty Pay, atuando em engenharia de software e na construção do back-end da plataforma
+* Desenvolvendo integrações com APIs externas
+* Estudando JavaScript, com ênfase em Node.js e Express.js para construção de APIs REST
+* Aprofundando conhecimentos em back-end, lógica de sistemas e modelagem de dados
 
 ---
 
 ### 💼 Projetos
 
 **📦 Sistema de Gestão de Terminais de Pagamento**
-Projeto de extensão da Faculdade Senac Minas, desenvolvido para uma empresa real do setor de maquininhas de cartão. O sistema cobre todo o ciclo de vida dos equipamentos: cadastro, acompanhamento e controle de estoque das maquininhas, aplicando regras e processos de negócio reais da operação.
+Projeto de extensão da Faculdade Senac Minas, desenvolvido para a empresa Liberty Pay que atua no setor de meios de pagamentos. O sistema cobre todo o ciclo de vida dos equipamentos: cadastro, acompanhamento e controle de estoque das maquininhas, gestão de chamados, demandas internas e criação de rotas de entregas, aplicando regras e processos de negócio reais da operação.
 Um dos pontos centrais do projeto é a **integração com a API da Capta**: o cadastro é feito primeiro no sistema desenvolvido e depois integrado à Capta via API, evitando retrabalho e centralizando a gestão em uma única origem de dados.
 Um sistema pensado para resolver um problema real de uma empresa real.
 
